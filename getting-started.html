@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Getting started — Basis</title>
+<meta name="description" content="From download to your first balance sheet: the five-minute guide to Basis.">
+<style>
+  :root{--ink:#0b0b0f;--ink-2:#3d3d46;--ink-3:#71717c;--paper:#fff;--paper-2:#f5f5f7;--accent:#4f46e5}
+  *{margin:0;padding:0;box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI Variable","Segoe UI",Roboto,Helvetica,Arial,sans-serif;color:var(--ink);background:var(--paper);-webkit-font-smoothing:antialiased}
+  a{color:var(--accent);text-decoration:none}
+  a:hover{text-decoration:underline}
+  nav{position:sticky;top:0;z-index:50;backdrop-filter:saturate(180%) blur(20px);-webkit-backdrop-filter:saturate(180%) blur(20px);background:rgba(255,255,255,.72);border-bottom:1px solid rgba(0,0,0,.06)}
+  .nav-inner{max-width:760px;margin:0 auto;display:flex;align-items:center;padding:0 22px;height:48px}
+  .brand{font-weight:700;font-size:17px;letter-spacing:-.02em;color:var(--ink)}
+  .brand span{color:var(--accent)}
+  .nav-inner .dl{margin-left:auto;font-size:12px;font-weight:600;color:#fff;background:var(--accent);padding:6px 14px;border-radius:999px}
+  .nav-inner .dl:hover{text-decoration:none;background:#6366f1}
+  main{max-width:760px;margin:0 auto;padding:70px 24px 100px}
+  h1{font-size:clamp(34px,6vw,52px);letter-spacing:-.03em;line-height:1.05}
+  .lede{margin-top:16px;font-size:19px;line-height:1.5;color:var(--ink-2)}
+  h2{font-size:26px;letter-spacing:-.02em;margin:64px 0 14px}
+  h2 .n{color:var(--accent);font-variant-numeric:tabular-nums;margin-right:8px}
+  p,li{font-size:16px;line-height:1.65;color:var(--ink-2);margin-top:12px}
+  ol,ul{padding-left:22px}
+  li{margin-top:8px}
+  b,strong{color:var(--ink)}
+  code{font-family:ui-monospace,Consolas,monospace;font-size:14px;background:var(--paper-2);border:1px solid #ececf1;border-radius:6px;padding:1px 6px;color:var(--ink)}
+  .note{margin-top:20px;background:#eef2ff;border:1px solid #e0e7ff;border-radius:14px;padding:16px 18px;font-size:14.5px;line-height:1.6;color:#3730a3}
+  table{width:100%;border-collapse:collapse;margin-top:16px;font-size:14.5px}
+  th,td{text-align:left;padding:10px 12px;border-bottom:1px solid #ececf1;vertical-align:top;line-height:1.5}
+  th{font-size:12px;text-transform:uppercase;letter-spacing:.08em;color:var(--ink-3)}
+  td:first-child{white-space:nowrap;font-weight:600;color:var(--ink)}
+  .tablewrap{overflow-x:auto}
+  footer{border-top:1px solid #ececf1;background:var(--paper-2);padding:30px 24px;text-align:center;font-size:12.5px;color:var(--ink-3)}
+</style>
+</head>
+<body>
+<nav>
+  <div class="nav-inner">
+    <a class="brand" href="index.html">Basis<span>.</span></a>
+    <a class="dl" href="https://github.com/cheeseRoll/basis-site/releases/latest/download/Basis.exe">Download</a>
+  </div>
+</nav>
+<main>
+  <h1>Getting started</h1>
+  <p class="lede">From download to your first balance sheet in about five minutes. No accounting-software experience needed — if you can fill a form, you can keep books in Basis.</p>
+
+  <h2><span class="n">1</span>Install Basis</h2>
+  <ol>
+    <li>Download <a href="https://github.com/cheeseRoll/basis-site/releases/latest/download/Basis.exe"><b>Basis.exe</b></a> and move it somewhere permanent (e.g. <code>C:\Basis\Basis.exe</code> or your Desktop).</li>
+    <li>Double-click it. If Windows shows <b>"Windows protected your PC"</b> (SmartScreen), click <b>More info → Run anyway</b> — Basis is new and independently distributed.</li>
+    <li>Basis opens in its own window. There's no installer, no account, and no internet needed.</li>
+  </ol>
+  <div class="note"><b>Where is my data?</b> Your books live in <code>%LOCALAPPDATA%\Basis</code> on your machine, in an append-only, tamper-evident ledger file. Nothing is uploaded anywhere. To back up, copy that folder.</div>
+
+  <h2><span class="n">2</span>Activate with your license key</h2>
+  <p>On first launch Basis asks for a license key — a long code starting with <code>BASIS-LIC-</code>. Paste the key you received and click <b>Activate Basis</b>.</p>
+  <ul>
+    <li>Activation is verified cryptographically <b>on your device</b> — no internet connection required.</li>
+    <li>Your key encodes your name, edition and included features. See them anytime under <b>Settings → License</b>.</li>
+  </ul>
+
+  <h2><span class="n">3</span>Create your company</h2>
+  <div class="tablewrap"><table>
+    <tr><th>Field</th><th>What to enter</th></tr>
+    <tr><td>Company name</td><td>Your legal or trading name</td></tr>
+    <tr><td>GSTIN</td><td>Your GST number, if you have one (optional)</td></tr>
+    <tr><td>Home state</td><td>The state your business is registered in — decides CGST/SGST vs IGST</td></tr>
+    <tr><td>Framework</td><td><b>Ind AS</b> (larger companies) or <b>AS</b> — Indian GAAP (most small businesses). Ask your CA if unsure; you can change it later</td></tr>
+    <tr><td>Books commence</td><td>The date your books start</td></tr>
+  </table></div>
+  <p>Not ready with real numbers? Click <b>Load a sample company</b> instead — a demo business with transactions you can explore freely.</p>
+
+  <h2><span class="n">4</span>Find your way around</h2>
+  <ul>
+    <li><b>Finance</b> — record transactions and read your live P&amp;L, balance sheet and trial balance. Every figure traces down to its journal entries and source documents.</li>
+    <li><b>Leases</b> — register a lease once; Basis computes ROU assets, depreciation and interest under Ind AS 116 and AS 19 in parallel.</li>
+    <li><b>GST</b> — record sales and purchases; CGST/SGST/IGST split automatically, with a GSTR-3B-style summary for filing.</li>
+    <li><b>Founder</b> — how the business is doing, at one glance.</li>
+    <li><b>Settings</b> — company profile, license, CSV exports, feedback, sample data.</li>
+  </ul>
+
+  <h2><span class="n">5</span>Record your first transaction</h2>
+  <ol>
+    <li>Go to <b>Finance</b> and start a new transaction.</li>
+    <li>Describe it ("Received ₹50,000 capital"), pick the date and accounts, enter debits and credits — the entry must balance.</li>
+    <li>Save. It's written to the permanent ledger and every statement updates instantly.</li>
+  </ol>
+  <ul>
+    <li><b>Write clear descriptions.</b> Six months later, "Paid vendor" tells you nothing.</li>
+    <li><b>Don't fear mistakes.</b> Basis never deletes — corrections are new entries and history stays visible. Your auditor will love this.</li>
+    <li><b>Use the GST tab for taxable sales/purchases</b> — you get the tax split and return summary for free.</li>
+  </ul>
+
+  <h2><span class="n">6</span>Month to month</h2>
+  <ul>
+    <li><b>Statements are always live</b> — read them in Finance whenever you like.</li>
+    <li><b>Close a period</b> when a month or year is final. Closing locks its entries; genuine corrections go through clearly-labelled prior-period adjustments.</li>
+    <li><b>Export to Excel</b> anytime: <b>Settings → Export</b> gives you Balance sheet, P&amp;L, Trial balance or GST summary as CSV.</li>
+  </ul>
+
+  <h2><span class="n">7</span>Send feedback</h2>
+  <p>Something confusing, broken, or missing? <b>Settings → Feedback</b>: pick a category, write your note, click <b>Save feedback</b>, then <b>"Email it to the Basis team"</b> so it reaches us right away. Every note shapes what gets built next.</p>
+
+  <h2><span class="n">8</span>Troubleshooting</h2>
+  <div class="tablewrap"><table>
+    <tr><th>Problem</th><th>Fix</th></tr>
+    <tr><td>SmartScreen warning</td><td>Click <b>More info → Run anyway</b></td></tr>
+    <tr><td>"Not activated"</td><td>Paste the full key (starts with <code>BASIS-LIC-</code>) with no characters lost</td></tr>
+    <tr><td>License expired</td><td>Your data is safe and readable — ask for a renewed key and paste it in</td></tr>
+    <tr><td>Window closed</td><td>Double-click Basis.exe again; your books reload from the ledger</td></tr>
+    <tr><td>Start over</td><td>Close Basis, rename <code>%LOCALAPPDATA%\Basis</code>, relaunch (keep the old folder as backup)</td></tr>
+  </table></div>
+</main>
+<footer>Basis — books you can trust, on your own machine. · <a href="index.html">Home</a> · <a href="mailto:harshbelde@gmail.com">Contact</a></footer>
+</body>
+</html>
