@@ -1,0 +1,11 @@
+{
+  "manifest": {
+    "minVersion": "",
+    "notes": "Auto-updates, backup & restore.",
+    "releasedAt": "2026-07-16",
+    "sha256": "d509ba1ed0393d1bf2a4b935ba4b3ff07fe9c91954521fe66901c133726ea98d",
+    "url": "https://github.com/cheeseRoll/basis-site/releases/download/v0.5.1/Basis.exe",
+    "version": "0.5.1"
+  },
+  "signature": "yDtGtlRdU4jhbSF7HGbdViyU-hKdlteSWGebIPyb_yYT5gCrsGLBh7zy7YsuyRGWSfxg79lM7cGfbMnd3d9VDQ"
+}
