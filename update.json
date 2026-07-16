@@ -1,11 +1,11 @@
 {
   "manifest": {
     "minVersion": "",
-    "notes": "Migrate from Tally/SAP/Excel in minutes.",
+    "notes": "Bill-wise outstandings: track and settle every open invoice.",
     "releasedAt": "2026-07-16",
-    "sha256": "f7d2f69a14314dff63b78c50904b15fae3b6229467fbd8b0ba8f1f5eff00dffb",
-    "url": "https://github.com/cheeseRoll/basis-site/releases/download/v0.6.0/Basis.exe",
-    "version": "0.6.0"
+    "sha256": "e098b4bcc29f4ded4daeb1e865d0d0bb0e5eea1f6645788ff388f902e96ab2dd",
+    "url": "https://github.com/cheeseRoll/basis-site/releases/download/v0.7.0/Basis.exe",
+    "version": "0.7.0"
   },
-  "signature": "wSaxhGvSJFUs3FnC97jXSLJqtsRljMuUdv7-XjVEYemIfTcDceUm09ozoVNB_npfn9DTt7aq-7M3iI5_Z9ttBg"
+  "signature": "4KtSypsaTr0OvVrx5JKnr8hWH4uNhyhGtjs9luCZ9M8gKdPjnri8luxeu8wRve9i5QdXNz8Rc3LiUg6rNDOrDg"
 }
